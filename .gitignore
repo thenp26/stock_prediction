@@ -1,0 +1,5 @@
+# Ignore custom virtual environment
+ham/
+
+# Ignore JetBrains IDE settings (e.g., PyCharm)
+.idea/
